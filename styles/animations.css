@@ -1,0 +1,35 @@
+/**
+ * animations.css
+ * ---------------------------------------------------------------------------
+ * Lightweight CSS-only animations for elements that don't need Framer
+ * Motion/GSAP (e.g. the scroll indicator). Scroll-triggered reveals and
+ * interactive motion live in components/animations instead.
+ * ---------------------------------------------------------------------------
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.scroll-indicator-line {
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(var(--text-secondary), transparent);
+}
+
+/* Hides the scrollbar on the horizontally-scrollable mobile nav while
+   keeping it fully scrollable via touch/trackpad/drag. */
+.no-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge legacy */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome/Safari/Edge */
+}

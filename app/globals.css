@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../styles/theme.css";
+@import "../styles/animations.css";
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    background-color: var(--bg);
+    scroll-behavior: auto; /* Lenis takes over smooth scrolling in JS */
+  }
+
+  body {
+    @apply font-sans text-text;
+    background:
+      radial-gradient(ellipse 60% 45% at 15% 8%, rgba(122, 132, 80, 0.1), transparent 60%),
+      radial-gradient(ellipse 55% 40% at 85% 25%, rgba(85, 107, 77, 0.08), transparent 60%),
+      radial-gradient(ellipse 70% 50% at 50% 95%, rgba(139, 106, 78, 0.07), transparent 65%),
+      var(--bg);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-medium tracking-tight;
+    line-height: 1.05;
+  }
+
+  ::selection {
+    background: rgba(164, 106, 75, 0.35);
+    color: var(--text);
+  }
+
+  /* Slim, quiet scrollbar that matches the palette instead of the browser default */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--surface-elevated);
+    border-radius: 100px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--sage);
+    outline-offset: 3px;
+  }
+}

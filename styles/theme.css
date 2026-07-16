@@ -1,0 +1,38 @@
+/**
+ * theme.css
+ * ---------------------------------------------------------------------------
+ * FROZEN DESIGN LANGUAGE — approved palette. Do not modify these values
+ * unless explicitly asked for a visual redesign. Tailwind's color tokens
+ * (tailwind.config.ts) read directly from these custom properties, so this
+ * file is the single source of truth for color across the app.
+ * ---------------------------------------------------------------------------
+ */
+
+:root {
+  /* Backgrounds */
+  --bg: #0b0d0a;
+  --bg-secondary: #141713;
+  --surface: #1d211c;
+  --surface-elevated: #262b24;
+
+  /* Text */
+  --text: #f2f0ea;
+  --text-secondary: #b7b4aa;
+  --text-muted: #8c8a82;
+
+  /* Primary accents */
+  --moss: #8a9a6b;
+  --clay: #a46a4b;
+  --sage: #9caf88;
+
+  /* Secondary earthy accents (used sparingly) */
+  --forest: #556b4d;
+  --olive: #7a8450;
+  --sand: #c7b299;
+  --copper: #b47a4d;
+  --bronze: #8c6b47;
+
+  /* Structure */
+  --border: rgba(242, 240, 234, 0.08);
+  --ease-premium: cubic-bezier(0.16, 0.8, 0.24, 1);
+}
